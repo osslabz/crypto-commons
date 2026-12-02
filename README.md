@@ -1,5 +1,5 @@
-Crypto Commons
-===============
+# Crypto Commons
+
 [![License](https://img.shields.io/github/license/osslabz/crypto-commons)](LICENSE)
 [![Build](https://img.shields.io/github/actions/workflow/status/osslabz/crypto-commons/build-on-push.yml?branch=dev&label=build&logo=git)](https://github.com/osslabz/crypto-commons/actions/workflows/build-on-push.yml)
 [![Release](https://img.shields.io/github/actions/workflow/status/osslabz/crypto-commons/release.yml?branch=dev&label=release&logo=semanticrelease)](https://github.com/osslabz/crypto-commons/actions/workflows/release.yml)
@@ -10,7 +10,9 @@ Common domain classes for crypto trading libraries: currency pairs, orders, OHLC
 
 It is meant to be pulled in transitively by exchange clients.
 
-Current release:
+## Installation
+
+Requires Java 17 or later.
 
 ```xml
 <dependency>
@@ -20,8 +22,7 @@ Current release:
 </dependency>
 ```
 
-Snapshots
----------
+### Snapshots
 
 Every push to `dev` publishes the next version as a `-SNAPSHOT` to Central's snapshot repository. Maven doesn't
 search that repository by default, so a build that wants a snapshot declares it:
