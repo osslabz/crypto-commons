@@ -1,10 +1,10 @@
 Crypto Commons
 ===============
-![GitHub](https://img.shields.io/github/license/osslabz/crypto-commons)
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/osslabz/crypto-commons/build-on-push.yml?branch=dev&label=build&logo=git)
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/osslabz/crypto-commons/release.yml?branch=dev&label=perform-release&logo=semanticrelease)
+[![License](https://img.shields.io/github/license/osslabz/crypto-commons)](LICENSE)
+[![Build](https://img.shields.io/github/actions/workflow/status/osslabz/crypto-commons/build-on-push.yml?branch=dev&label=build&logo=git)](https://github.com/osslabz/crypto-commons/actions/workflows/build-on-push.yml)
+[![Release](https://img.shields.io/github/actions/workflow/status/osslabz/crypto-commons/release.yml?branch=dev&label=release&logo=semanticrelease)](https://github.com/osslabz/crypto-commons/actions/workflows/release.yml)
 [![Reproducible Builds](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/jvm-repo-rebuild/reproducible-central/master/content/net/osslabz/crypto-commons/badge.json)](https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/content/net/osslabz/crypto-commons/README.md)
-[![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/crypto-commons?label=Maven%20Central)](https://search.maven.org/artifact/net.osslabz/crypto-commons)
+[![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/crypto-commons?label=Maven%20Central)](https://central.sonatype.com/artifact/net.osslabz/crypto-commons)
 
 Contains some common classes used by various other crypto related projects.
 
