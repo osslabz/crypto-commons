@@ -16,7 +16,7 @@ Current release:
 <dependency>
     <groupId>net.osslabz</groupId>
     <artifactId>crypto-commons</artifactId>
-    <version>0.6.4</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 
