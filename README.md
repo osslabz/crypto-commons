@@ -40,3 +40,7 @@ search that repository by default, so a build that wants a snapshot declares it:
     </repository>
 </repositories>
 ```
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
