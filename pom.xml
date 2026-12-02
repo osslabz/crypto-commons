@@ -7,8 +7,7 @@
     <version>1.1.1-SNAPSHOT</version>
 
     <name>${project.groupId}:${project.artifactId}</name>
-    <description>Provides common functionality for some of my crypto related projects.
-    </description>
+    <description>Common domain classes for crypto trading libraries: currency pairs, orders, OHLC data and exchange identifiers.</description>
     <url>https://github.com/osslabz/crypto-commons</url>
 
     <properties>
