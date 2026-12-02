@@ -6,9 +6,9 @@ Crypto Commons
 [![Reproducible Builds](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/jvm-repo-rebuild/reproducible-central/master/content/net/osslabz/crypto-commons/badge.json)](https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/content/net/osslabz/crypto-commons/README.md)
 [![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/crypto-commons?label=Maven%20Central)](https://central.sonatype.com/artifact/net.osslabz/crypto-commons)
 
-Contains some common classes used by various other crypto related projects.
+Common domain classes for crypto trading libraries: currency pairs, orders, OHLC data and exchange identifiers.
 
-There probably won't be any benefit for anybody to use this directly, it's pulled transitively when required.
+It is meant to be pulled in transitively by exchange clients.
 
 Current release:
 
